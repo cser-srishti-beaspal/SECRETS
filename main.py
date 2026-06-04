@@ -5,7 +5,7 @@ def main():
     secret_token = os.environ.get("MY_SECRET_TOKEN")
     
     if not secret_token:
-        print("❌ Error: MY_SECRET_TOKEN environment variable is not set.")
+        print("❌Error: MY_SECRET_TOKEN environment variable is not set.")
         print("Please configure the secret in GitHub repository settings and ensure it is passed to the workflow.")
         return
         
